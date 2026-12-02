@@ -1,0 +1,395 @@
+{
+ "device_now": 1800003600,
+ "states": [
+  {
+   "extra_data": {
+    "device_time": 1800003595,
+    "native_unit_of_measurement": "Wh",
+    "native_value": 900.0
+   },
+   "last_seen": "2026-12-02T21:20:42.941373+00:00",
+   "state": {
+    "attributes": {
+     "device_class": "energy",
+     "friendly_name": "IoTaWatt Plus Grid energy",
+     "state_class": "total",
+     "unit_of_measurement": "kWh"
+    },
+    "context": {
+     "id": "01M8WA34XX3TDBK8JAQ9HDFSHF",
+     "parent_id": null,
+     "user_id": null
+    },
+    "entity_id": "sensor.iotawatt_plus_grid_energy",
+    "last_changed": "2026-12-02T21:20:42.941184+00:00",
+    "last_reported": "2026-12-02T21:20:42.941184+00:00",
+    "last_updated": "2026-12-02T21:20:42.941184+00:00",
+    "state": "0.9"
+   }
+  },
+  {
+   "extra_data": {
+    "device_time": 1800003595,
+    "native_unit_of_measurement": "Wh",
+    "native_value": -360.0
+   },
+   "last_seen": "2026-12-02T21:20:42.941373+00:00",
+   "state": {
+    "attributes": {
+     "device_class": "energy",
+     "friendly_name": "IoTaWatt Plus PV1 energy",
+     "state_class": "total",
+     "unit_of_measurement": "kWh"
+    },
+    "context": {
+     "id": "01M8WA34XXRQRR44CSY00FR792",
+     "parent_id": null,
+     "user_id": null
+    },
+    "entity_id": "sensor.iotawatt_plus_pv1_energy",
+    "last_changed": "2026-12-02T21:20:42.941197+00:00",
+    "last_reported": "2026-12-02T21:20:42.941197+00:00",
+    "last_updated": "2026-12-02T21:20:42.941197+00:00",
+    "state": "-0.36"
+   }
+  },
+  {
+   "extra_data": {
+    "device_time": 1800003595,
+    "native_unit_of_measurement": "Wh",
+    "native_value": 72.0
+   },
+   "last_seen": "2026-12-02T21:20:42.941373+00:00",
+   "state": {
+    "attributes": {
+     "device_class": "energy",
+     "friendly_name": "IoTaWatt Plus PV2 energy",
+     "state_class": "total",
+     "unit_of_measurement": "kWh"
+    },
+    "context": {
+     "id": "01M8WA34XXSHTX5NCN4F6AJ8PD",
+     "parent_id": null,
+     "user_id": null
+    },
+    "entity_id": "sensor.iotawatt_plus_pv2_energy",
+    "last_changed": "2026-12-02T21:20:42.941204+00:00",
+    "last_reported": "2026-12-02T21:20:42.941204+00:00",
+    "last_updated": "2026-12-02T21:20:42.941204+00:00",
+    "state": "0.072"
+   }
+  },
+  {
+   "extra_data": {
+    "device_time": 1800003595,
+    "native_unit_of_measurement": "Wh",
+    "native_value": 72.0
+   },
+   "last_seen": "2026-12-02T21:20:42.941373+00:00",
+   "state": {
+    "attributes": {
+     "device_class": "energy",
+     "friendly_name": "IoTaWatt Plus AlumbradoPiso energy",
+     "state_class": "total_increasing",
+     "unit_of_measurement": "kWh"
+    },
+    "context": {
+     "id": "01M8WA34XX4WQ0VKSK8D8RY6A8",
+     "parent_id": null,
+     "user_id": null
+    },
+    "entity_id": "sensor.iotawatt_plus_alumbradopiso_energy",
+    "last_changed": "2026-12-02T21:20:42.941224+00:00",
+    "last_reported": "2026-12-02T21:20:42.941224+00:00",
+    "last_updated": "2026-12-02T21:20:42.941224+00:00",
+    "state": "0.072"
+   }
+  },
+  {
+   "extra_data": {
+    "device_time": 1800003595,
+    "native_unit_of_measurement": "Wh",
+    "native_value": 72.0
+   },
+   "last_seen": "2026-12-02T21:20:42.941373+00:00",
+   "state": {
+    "attributes": {
+     "device_class": "energy",
+     "friendly_name": "IoTaWatt Plus AirCondition energy",
+     "state_class": "total_increasing",
+     "unit_of_measurement": "kWh"
+    },
+    "context": {
+     "id": "01M8WA34XX609NXQ2AM4G20B9W",
+     "parent_id": null,
+     "user_id": null
+    },
+    "entity_id": "sensor.iotawatt_plus_aircondition_energy",
+    "last_changed": "2026-12-02T21:20:42.941232+00:00",
+    "last_reported": "2026-12-02T21:20:42.941232+00:00",
+    "last_updated": "2026-12-02T21:20:42.941232+00:00",
+    "state": "0.072"
+   }
+  },
+  {
+   "extra_data": {
+    "device_time": 1800003595,
+    "native_unit_of_measurement": "Wh",
+    "native_value": 72.0
+   },
+   "last_seen": "2026-12-02T21:20:42.941373+00:00",
+   "state": {
+    "attributes": {
+     "device_class": "energy",
+     "friendly_name": "IoTaWatt Plus TomasCocina energy",
+     "state_class": "total_increasing",
+     "unit_of_measurement": "kWh"
+    },
+    "context": {
+     "id": "01M8WA34XXB5CRRZ868R9WJ82C",
+     "parent_id": null,
+     "user_id": null
+    },
+    "entity_id": "sensor.iotawatt_plus_tomascocina_energy",
+    "last_changed": "2026-12-02T21:20:42.941238+00:00",
+    "last_reported": "2026-12-02T21:20:42.941238+00:00",
+    "last_updated": "2026-12-02T21:20:42.941238+00:00",
+    "state": "0.072"
+   }
+  },
+  {
+   "extra_data": {
+    "device_time": 1800003595,
+    "native_unit_of_measurement": "Wh",
+    "native_value": 72.0
+   },
+   "last_seen": "2026-12-02T21:20:42.941373+00:00",
+   "state": {
+    "attributes": {
+     "device_class": "energy",
+     "friendly_name": "IoTaWatt Plus TomasExterior energy",
+     "state_class": "total_increasing",
+     "unit_of_measurement": "kWh"
+    },
+    "context": {
+     "id": "01M8WA34XXTHJCMS3EZDACXT54",
+     "parent_id": null,
+     "user_id": null
+    },
+    "entity_id": "sensor.iotawatt_plus_tomasexterior_energy",
+    "last_changed": "2026-12-02T21:20:42.941243+00:00",
+    "last_reported": "2026-12-02T21:20:42.941243+00:00",
+    "last_updated": "2026-12-02T21:20:42.941243+00:00",
+    "state": "0.072"
+   }
+  },
+  {
+   "extra_data": {
+    "device_time": 1800003595,
+    "native_unit_of_measurement": "Wh",
+    "native_value": 72.0
+   },
+   "last_seen": "2026-12-02T21:20:42.941373+00:00",
+   "state": {
+    "attributes": {
+     "device_class": "energy",
+     "friendly_name": "IoTaWatt Plus RadiadoresPB energy",
+     "state_class": "total_increasing",
+     "unit_of_measurement": "kWh"
+    },
+    "context": {
+     "id": "01M8WA34XX9TJB6S7J5CFZBGCQ",
+     "parent_id": null,
+     "user_id": null
+    },
+    "entity_id": "sensor.iotawatt_plus_radiadorespb_energy",
+    "last_changed": "2026-12-02T21:20:42.941247+00:00",
+    "last_reported": "2026-12-02T21:20:42.941247+00:00",
+    "last_updated": "2026-12-02T21:20:42.941247+00:00",
+    "state": "0.072"
+   }
+  },
+  {
+   "extra_data": {
+    "device_time": 1800003595,
+    "native_unit_of_measurement": "Wh",
+    "native_value": 72.0
+   },
+   "last_seen": "2026-12-02T21:20:42.941373+00:00",
+   "state": {
+    "attributes": {
+     "device_class": "energy",
+     "friendly_name": "IoTaWatt Plus Piscina energy",
+     "state_class": "total_increasing",
+     "unit_of_measurement": "kWh"
+    },
+    "context": {
+     "id": "01M8WA34XXG679Q8DV7YX4CNXP",
+     "parent_id": null,
+     "user_id": null
+    },
+    "entity_id": "sensor.iotawatt_plus_piscina_energy",
+    "last_changed": "2026-12-02T21:20:42.941252+00:00",
+    "last_reported": "2026-12-02T21:20:42.941252+00:00",
+    "last_updated": "2026-12-02T21:20:42.941252+00:00",
+    "state": "0.072"
+   }
+  },
+  {
+   "extra_data": {
+    "device_time": 1800003595,
+    "native_unit_of_measurement": "Wh",
+    "native_value": 72.0
+   },
+   "last_seen": "2026-12-02T21:20:42.941373+00:00",
+   "state": {
+    "attributes": {
+     "device_class": "energy",
+     "friendly_name": "IoTaWatt Plus Bomba energy",
+     "state_class": "total_increasing",
+     "unit_of_measurement": "kWh"
+    },
+    "context": {
+     "id": "01M8WA34XXP3YZ8E9P9HKMCFAH",
+     "parent_id": null,
+     "user_id": null
+    },
+    "entity_id": "sensor.iotawatt_plus_bomba_energy",
+    "last_changed": "2026-12-02T21:20:42.941256+00:00",
+    "last_reported": "2026-12-02T21:20:42.941256+00:00",
+    "last_updated": "2026-12-02T21:20:42.941256+00:00",
+    "state": "0.072"
+   }
+  },
+  {
+   "extra_data": {
+    "device_time": 1800003595,
+    "native_unit_of_measurement": "Wh",
+    "native_value": 72.0
+   },
+   "last_seen": "2026-12-02T21:20:42.941373+00:00",
+   "state": {
+    "attributes": {
+     "device_class": "energy",
+     "friendly_name": "IoTaWatt Plus RadiadoresPiso energy",
+     "state_class": "total_increasing",
+     "unit_of_measurement": "kWh"
+    },
+    "context": {
+     "id": "01M8WA34XX5T5YENAEADNX6FM9",
+     "parent_id": null,
+     "user_id": null
+    },
+    "entity_id": "sensor.iotawatt_plus_radiadorespiso_energy",
+    "last_changed": "2026-12-02T21:20:42.941260+00:00",
+    "last_reported": "2026-12-02T21:20:42.941260+00:00",
+    "last_updated": "2026-12-02T21:20:42.941260+00:00",
+    "state": "0.072"
+   }
+  },
+  {
+   "extra_data": {
+    "device_time": 1800003595,
+    "native_unit_of_measurement": "Wh",
+    "native_value": 72.0
+   },
+   "last_seen": "2026-12-02T21:20:42.941373+00:00",
+   "state": {
+    "attributes": {
+     "device_class": "energy",
+     "friendly_name": "IoTaWatt Plus Tomas_PB energy",
+     "state_class": "total_increasing",
+     "unit_of_measurement": "kWh"
+    },
+    "context": {
+     "id": "01M8WA34XXX3EEWQHS9S9KYR0A",
+     "parent_id": null,
+     "user_id": null
+    },
+    "entity_id": "sensor.iotawatt_plus_tomas_pb_energy",
+    "last_changed": "2026-12-02T21:20:42.941265+00:00",
+    "last_reported": "2026-12-02T21:20:42.941265+00:00",
+    "last_updated": "2026-12-02T21:20:42.941265+00:00",
+    "state": "0.072"
+   }
+  },
+  {
+   "extra_data": {
+    "device_time": 1800003595,
+    "native_unit_of_measurement": "Wh",
+    "native_value": 72.0
+   },
+   "last_seen": "2026-12-02T21:20:42.941373+00:00",
+   "state": {
+    "attributes": {
+     "device_class": "energy",
+     "friendly_name": "IoTaWatt Plus Alumbrado_PB energy",
+     "state_class": "total_increasing",
+     "unit_of_measurement": "kWh"
+    },
+    "context": {
+     "id": "01M8WA34XXQ638Y59GXP74TDDY",
+     "parent_id": null,
+     "user_id": null
+    },
+    "entity_id": "sensor.iotawatt_plus_alumbrado_pb_energy",
+    "last_changed": "2026-12-02T21:20:42.941269+00:00",
+    "last_reported": "2026-12-02T21:20:42.941269+00:00",
+    "last_updated": "2026-12-02T21:20:42.941269+00:00",
+    "state": "0.072"
+   }
+  },
+  {
+   "extra_data": {
+    "device_time": 1800003595,
+    "native_unit_of_measurement": "Wh",
+    "native_value": 72.0
+   },
+   "last_seen": "2026-12-02T21:20:42.941373+00:00",
+   "state": {
+    "attributes": {
+     "device_class": "energy",
+     "friendly_name": "IoTaWatt Plus House energy",
+     "state_class": "total_increasing",
+     "unit_of_measurement": "kWh"
+    },
+    "context": {
+     "id": "01M8WA34XXKC4186CJG62SPHWD",
+     "parent_id": null,
+     "user_id": null
+    },
+    "entity_id": "sensor.iotawatt_plus_house_energy",
+    "last_changed": "2026-12-02T21:20:42.941273+00:00",
+    "last_reported": "2026-12-02T21:20:42.941273+00:00",
+    "last_updated": "2026-12-02T21:20:42.941273+00:00",
+    "state": "0.072"
+   }
+  },
+  {
+   "extra_data": {
+    "device_time": 1800003595,
+    "native_unit_of_measurement": "Wh",
+    "native_value": -180.0
+   },
+   "last_seen": "2026-12-02T21:20:42.941373+00:00",
+   "state": {
+    "attributes": {
+     "device_class": "energy",
+     "friendly_name": "IoTaWatt Plus Solar energy",
+     "state_class": "total",
+     "unit_of_measurement": "kWh"
+    },
+    "context": {
+     "id": "01M8WA34XXJK24CJ6JMDQVWT59",
+     "parent_id": null,
+     "user_id": null
+    },
+    "entity_id": "sensor.iotawatt_plus_solar_energy",
+    "last_changed": "2026-12-02T21:20:42.941278+00:00",
+    "last_reported": "2026-12-02T21:20:42.941278+00:00",
+    "last_updated": "2026-12-02T21:20:42.941278+00:00",
+    "state": "-0.18"
+   }
+  }
+ ]
+}

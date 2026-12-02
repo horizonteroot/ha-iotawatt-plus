@@ -1,0 +1,27 @@
+{
+ "data": {
+  "host": "127.0.0.1:58658"
+ },
+ "domain": "iotawatt_plus",
+ "entry_id": "01M8WA34VSJ5N93H9NT68N9DQ2",
+ "minor_version": 1,
+ "options": {
+  "bidirectional_channels": "Grid, PV1, PV2, Solar",
+  "channels": [],
+  "deadband": 10.0,
+  "device_interval": 5.0,
+  "energy_exclude": [
+   "Induction"
+  ],
+  "energy_interval": 60.0,
+  "grid_series": "Grid",
+  "max_age": 60.0,
+  "query_timeout": 10.0,
+  "request_timeout": 4.0,
+  "scan_interval": 5.0,
+  "surplus_windows": "30, 60, 300"
+ },
+ "title": "IoTaWatt Plus",
+ "unique_id": "AA:BB:CC:DD:EE:FF",
+ "version": 1
+}

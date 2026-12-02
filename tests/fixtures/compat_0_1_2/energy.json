@@ -1,0 +1,122 @@
+{
+ "sensor.iotawatt_plus_aircondition_energy": {
+  "extra": {
+   "device_time": 1800003595,
+   "native_unit_of_measurement": "Wh",
+   "native_value": 72.0
+  },
+  "state": "0.072"
+ },
+ "sensor.iotawatt_plus_alumbrado_pb_energy": {
+  "extra": {
+   "device_time": 1800003595,
+   "native_unit_of_measurement": "Wh",
+   "native_value": 72.0
+  },
+  "state": "0.072"
+ },
+ "sensor.iotawatt_plus_alumbradopiso_energy": {
+  "extra": {
+   "device_time": 1800003595,
+   "native_unit_of_measurement": "Wh",
+   "native_value": 72.0
+  },
+  "state": "0.072"
+ },
+ "sensor.iotawatt_plus_bomba_energy": {
+  "extra": {
+   "device_time": 1800003595,
+   "native_unit_of_measurement": "Wh",
+   "native_value": 72.0
+  },
+  "state": "0.072"
+ },
+ "sensor.iotawatt_plus_grid_energy": {
+  "extra": {
+   "device_time": 1800003595,
+   "native_unit_of_measurement": "Wh",
+   "native_value": 900.0
+  },
+  "state": "0.9"
+ },
+ "sensor.iotawatt_plus_house_energy": {
+  "extra": {
+   "device_time": 1800003595,
+   "native_unit_of_measurement": "Wh",
+   "native_value": 72.0
+  },
+  "state": "0.072"
+ },
+ "sensor.iotawatt_plus_piscina_energy": {
+  "extra": {
+   "device_time": 1800003595,
+   "native_unit_of_measurement": "Wh",
+   "native_value": 72.0
+  },
+  "state": "0.072"
+ },
+ "sensor.iotawatt_plus_pv1_energy": {
+  "extra": {
+   "device_time": 1800003595,
+   "native_unit_of_measurement": "Wh",
+   "native_value": -360.0
+  },
+  "state": "-0.36"
+ },
+ "sensor.iotawatt_plus_pv2_energy": {
+  "extra": {
+   "device_time": 1800003595,
+   "native_unit_of_measurement": "Wh",
+   "native_value": 72.0
+  },
+  "state": "0.072"
+ },
+ "sensor.iotawatt_plus_radiadorespb_energy": {
+  "extra": {
+   "device_time": 1800003595,
+   "native_unit_of_measurement": "Wh",
+   "native_value": 72.0
+  },
+  "state": "0.072"
+ },
+ "sensor.iotawatt_plus_radiadorespiso_energy": {
+  "extra": {
+   "device_time": 1800003595,
+   "native_unit_of_measurement": "Wh",
+   "native_value": 72.0
+  },
+  "state": "0.072"
+ },
+ "sensor.iotawatt_plus_solar_energy": {
+  "extra": {
+   "device_time": 1800003595,
+   "native_unit_of_measurement": "Wh",
+   "native_value": -180.0
+  },
+  "state": "-0.18"
+ },
+ "sensor.iotawatt_plus_tomas_pb_energy": {
+  "extra": {
+   "device_time": 1800003595,
+   "native_unit_of_measurement": "Wh",
+   "native_value": 72.0
+  },
+  "state": "0.072"
+ },
+ "sensor.iotawatt_plus_tomascocina_energy": {
+  "extra": {
+   "device_time": 1800003595,
+   "native_unit_of_measurement": "Wh",
+   "native_value": 72.0
+  },
+  "state": "0.072"
+ },
+ "sensor.iotawatt_plus_tomasexterior_energy": {
+  "extra": {
+   "device_time": 1800003595,
+   "native_unit_of_measurement": "Wh",
+   "native_value": 72.0
+  },
+  "state": "0.072"
+ }
+}
