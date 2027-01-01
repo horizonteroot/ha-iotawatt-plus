@@ -25,7 +25,7 @@
           "energy_exclude": "Canales sin sensor de energía"
         },
         "data_description": {
-          "scan_interval": "Cada cuánto se consulta la potencia (2–60 s). Las automatizaciones ven siempre el último valor.",
+          "scan_interval": "Cada cuánto se consulta la potencia (2–60 s). Las automatizaciones ven una lectura cuando se guarda: consulta «Cambio mínimo para guardar un valor» y «Guardar al menos cada».",
           "energy_interval": "Cada cuánto se leen los kWh acumulados que calcula el IoTaWatt.",
           "device_interval": "Cada cuánto se leen firmware, WiFi y tiempo encendido.",
           "request_timeout": "Espera máxima de cada lectura instantánea (/status). Una lectura fallida se reintenta una vez; los sensores mantienen su valor hasta que es más antiguo que «Guardar al menos cada».",
@@ -68,7 +68,7 @@
           "energy_exclude": "Canales sin sensor de energía"
         },
         "data_description": {
-          "scan_interval": "Cada cuánto se consulta la potencia (2–60 s). Las automatizaciones ven siempre el último valor.",
+          "scan_interval": "Cada cuánto se consulta la potencia (2–60 s). Las automatizaciones ven una lectura cuando se guarda: consulta «Cambio mínimo para guardar un valor» y «Guardar al menos cada».",
           "energy_interval": "Cada cuánto se leen los kWh acumulados que calcula el IoTaWatt.",
           "device_interval": "Cada cuánto se leen firmware, WiFi y tiempo encendido.",
           "request_timeout": "Espera máxima de cada lectura instantánea (/status). Una lectura fallida se reintenta una vez; los sensores mantienen su valor hasta que es más antiguo que «Guardar al menos cada».",

@@ -4,12 +4,11 @@ from typing import Any
 
 import pytest
 from aiohttp import web
-from pytest_homeassistant_custom_component.common import MockConfigEntry
 
 from custom_components.iotawatt_plus import const
 from custom_components.iotawatt_plus.const import DOMAIN
 
-pytest_plugins = "pytest_homeassistant_custom_component"
+from .helpers import MockConfigEntry
 
 NAMES = ["Voltage", "Grid", "PV1", "PV2", "Induction", "AlumbradoPiso", "AirCondition",
          "TomasCocina", "TomasExterior", "RadiadoresPB", "Piscina", "Bomba",

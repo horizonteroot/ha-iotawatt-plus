@@ -25,7 +25,7 @@
           "energy_exclude": "Channels without energy sensor"
         },
         "data_description": {
-          "scan_interval": "How often the IoTaWatt is polled for power (2–60 s). Automations always see the latest value.",
+          "scan_interval": "How often the IoTaWatt is polled for power (2–60 s). Automations see a reading when it is stored: see 'Minimum change to store a value' and 'Store at least every'.",
           "energy_interval": "How often the kWh totals computed by the IoTaWatt are read.",
           "device_interval": "How often firmware, Wi-Fi and uptime are read.",
           "request_timeout": "Maximum wait for each live reading (/status). A missed reading is retried once; sensors keep their value until it is older than 'Store at least every'.",
@@ -68,7 +68,7 @@
           "energy_exclude": "Channels without energy sensor"
         },
         "data_description": {
-          "scan_interval": "How often the IoTaWatt is polled for power (2–60 s). Automations always see the latest value.",
+          "scan_interval": "How often the IoTaWatt is polled for power (2–60 s). Automations see a reading when it is stored: see 'Minimum change to store a value' and 'Store at least every'.",
           "energy_interval": "How often the kWh totals computed by the IoTaWatt are read.",
           "device_interval": "How often firmware, Wi-Fi and uptime are read.",
           "request_timeout": "Maximum wait for each live reading (/status). A missed reading is retried once; sensors keep their value until it is older than 'Store at least every'.",

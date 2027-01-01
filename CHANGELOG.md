@@ -2,12 +2,20 @@
 
 ## 0.1.4
 
+Restart Home Assistant after updating.
+
 ### Fixed
 - Home Assistant 2026.12 no longer logs `'iotawatt_plus' sets DeviceInfo['connections']`, which would have stopped working in 2027.12. The device is registered exactly as before: same identifiers, and the same MAC connection when the IoTaWatt reports one.
 - The integration loads on Home Assistant 2025.1 and 2025.2 again, the minimum version it declares. It needed 2025.3 since it imported `AddConfigEntryEntitiesCallback`.
+- The help text of *Power polling interval* and the README no longer say that automations always see the latest reading. Automations see a reading when it is stored: when power changes by at least *Minimum change to store a value*, or once every *Store at least every*. Set the minimum change to 0 if they need every change.
 
 ### Added
-- The manifest declares the category `energy.meters_monitoring` and the connectivity `network`, so Home Assistant and HACS can list the integration under energy meters and show that it reaches the device over the local network.
+- The manifest declares the category `energy.meters_monitoring` and the connectivity `network`, so the Home Assistant Marketplace can list the integration under energy meters and show that it reaches the device over the local network.
+- Installation instructions for the Home Assistant Marketplace (Home Assistant 2026.11 or newer), with a button that opens the repository in it, and a button that starts the setup. The HACS instructions stay for older versions.
+
+### Changed
+- The tests also run on the latest stable Home Assistant and on the latest Home Assistant beta, every day, with the official `pytest-homeassistant` package. Older versions are still tested with `pytest-homeassistant-custom-component`.
+- `strings.json` is removed: custom integrations only use `translations/`, which holds the same texts.
 
 Entities, unique IDs, names, settings and polling intervals do not change.
 

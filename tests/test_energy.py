@@ -3,12 +3,9 @@
 import logging
 
 from homeassistant.core import State
-from pytest_homeassistant_custom_component.common import (
-    mock_restore_cache,
-    mock_restore_cache_with_extra_data,
-)
 
 from .conftest import setup_entry
+from .helpers import mock_restore_cache, mock_restore_cache_with_extra_data
 
 GRID = "sensor.iotawatt_plus_grid_energy"
 INDUCTION = "sensor.iotawatt_plus_induction_energy"

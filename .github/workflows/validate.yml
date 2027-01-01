@@ -3,7 +3,12 @@ name: Validate
 on:
   push:
   pull_request:
+  schedule:
+    - cron: "17 4 * * *"
   workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   hassfest:
@@ -12,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: home-assistant/actions/hassfest@master
 
-  hacs:
+  marketplace:
     runs-on: ubuntu-latest
     steps:
       - uses: hacs/action@main
@@ -20,12 +25,35 @@ jobs:
           category: integration
 
   tests:
+    name: tests (${{ matrix.name }})
     runs-on: ubuntu-latest
+    continue-on-error: ${{ matrix.experimental }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # Older Home Assistant, with the community test package
+          - name: legacy
+            python-version: "3.13"
+            install: -r requirements_test_legacy.txt
+            experimental: false
+          # Latest stable Home Assistant, with the official test package
+          - name: stable
+            python-version: "3.14"
+            install: -r requirements_test.txt
+            experimental: false
+          # Latest Home Assistant beta: reported, but allowed to fail
+          - name: beta
+            python-version: "3.14"
+            install: --pre -r requirements_test.txt
+            experimental: true
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.13"
-      - run: pip install -r requirements_test.txt ruff
+          python-version: ${{ matrix.python-version }}
+      - run: pip install ${{ matrix.install }}
+      - run: pip install ruff
+      - run: pip list | grep -i -E "^(homeassistant|pytest-homeassistant)"
       - run: ruff check .
       - run: pytest tests -q

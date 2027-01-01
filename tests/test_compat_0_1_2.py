@@ -25,13 +25,11 @@ from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers import restore_state
 from homeassistant.helpers.json import json_dumps
-from pytest_homeassistant_custom_component.common import (
-    MockConfigEntry,
-    mock_restore_cache_with_extra_data,
-)
 
 from custom_components.iotawatt_plus import const
 from custom_components.iotawatt_plus.const import DOMAIN
+
+from .helpers import MockConfigEntry, mock_restore_cache_with_extra_data
 
 FIXTURE = Path(__file__).parent / "fixtures" / "compat_0_1_2"
 SETTINGS = {
