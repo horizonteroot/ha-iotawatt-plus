@@ -18,10 +18,11 @@ async def test_default_deadband_skips_small_changes(
     hass: HomeAssistant, fake_iotawatt: FakeIoTaWatt
 ) -> None:
     entry = await setup_entry(hass, fake_iotawatt)
-    # The first reading after setup is always stored
-    assert await _read(hass, entry, fake_iotawatt, 1291) == "1291.0"
-    assert await _read(hass, entry, fake_iotawatt, 1300) == "1291.0"  # 9 W: not stored
-    assert await _read(hass, entry, fake_iotawatt, 1301) == "1301.0"  # 10 W: stored
+    # The first new reading after setup is always stored. It has to differ from
+    # the one read during setup: the coordinator skips updates with equal data.
+    assert await _read(hass, entry, fake_iotawatt, 1200) == "1200.0"
+    assert await _read(hass, entry, fake_iotawatt, 1209) == "1200.0"  # 9 W: not stored
+    assert await _read(hass, entry, fake_iotawatt, 1210) == "1210.0"  # 10 W: stored
 
 
 async def test_zero_deadband_stores_every_change(
