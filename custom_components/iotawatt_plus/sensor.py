@@ -29,9 +29,15 @@ from homeassistant.core import HomeAssistant, callback
 from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers.device_registry import CONNECTION_NETWORK_MAC, DeviceInfo
-from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 from homeassistant.util.unit_conversion import EnergyConverter
+
+try:
+    from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
+except ImportError:  # Home Assistant older than 2025.3
+    from homeassistant.helpers.entity_platform import (
+        AddEntitiesCallback as AddConfigEntryEntitiesCallback,
+    )
 
 from . import IoTaWattPlusConfigEntry
 from .const import DOMAIN, MANUFACTURER
@@ -42,17 +48,21 @@ _LOGGER = logging.getLogger(__name__)
 
 def _device_info(entry: IoTaWattPlusConfigEntry) -> DeviceInfo:
     dev = entry.runtime_data.device.data or {}
-    info = DeviceInfo(
+    # Everything goes through the constructor: DeviceInfo is a dataclass in
+    # current Home Assistant and a TypedDict in older versions, and keyword
+    # arguments are the only way to build it that both accept.
+    optional: dict[str, Any] = {}
+    if mac := dev.get("mac"):
+        optional["connections"] = {(CONNECTION_NETWORK_MAC, mac.lower())}
+    return DeviceInfo(
         identifiers={(DOMAIN, entry.unique_id or entry.entry_id)},
         manufacturer=MANUFACTURER,
         model="IoTaWatt",
         name=entry.title,
         sw_version=dev.get("version"),
         configuration_url=entry.runtime_data.client.host,
+        **optional,
     )
-    if dev.get("mac"):
-        info["connections"] = {(CONNECTION_NETWORK_MAC, dev["mac"].lower())}
-    return info
 
 
 async def async_setup_entry(

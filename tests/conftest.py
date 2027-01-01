@@ -26,6 +26,7 @@ class FakeIoTaWatt:
         self.grid = 1291
         self.rates: dict[str, float] = {"Grid": 0.25, "PV1": -0.1, "Solar": -0.05}  # Wh/s
         self.fail = 0  # the next N requests answer HTTP 500
+        self.mac: str | None = "AA:BB:CC:DD:EE:FF"  # None: /status reports no MAC
         self.queries: list[tuple[list[str], int, int]] = []
 
     def wh(self, name: str, begin: int, end: int) -> float:
@@ -57,9 +58,12 @@ class FakeIoTaWatt:
             self.queries.append((names, begin, end))
             return web.json_response([[self.wh(n, begin, end) for n in names]])
         if request.path == "/status" and "device" in q:
+            wifi: dict[str, Any] = {"RSSI": -60}
+            if self.mac:
+                wifi = {"mac": self.mac, **wifi}
             return web.json_response({
                 "device": {"name": "IotaWatt"},
-                "wifi": {"mac": "AA:BB:CC:DD:EE:FF", "RSSI": -60},
+                "wifi": wifi,
                 "stats": {"runseconds": 12345, "version": "02_08_03"},
             })
         if request.path == "/status" and "stats" in q:

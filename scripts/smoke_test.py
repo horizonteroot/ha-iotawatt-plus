@@ -3,7 +3,7 @@
 Read only: it sends GET requests and never changes the device configuration.
 Only aiohttp is needed; Home Assistant does not have to be installed.
 
-    python scripts/smoke_test.py 192.168.1.50 [--grid Grid] [--timeout 4]
+    python scripts/smoke_test.py iotawatt.local [--grid Grid] [--timeout 4]
 """
 
 from __future__ import annotations

@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.4
+
+### Fixed
+- Home Assistant 2026.12 no longer logs `'iotawatt_plus' sets DeviceInfo['connections']`, which would have stopped working in 2027.12. The device is registered exactly as before: same identifiers, and the same MAC connection when the IoTaWatt reports one.
+- The integration loads on Home Assistant 2025.1 and 2025.2 again, the minimum version it declares. It needed 2025.3 since it imported `AddConfigEntryEntitiesCallback`.
+
+### Added
+- The manifest declares the category `energy.meters_monitoring` and the connectivity `network`, so Home Assistant and HACS can list the integration under energy meters and show that it reaches the device over the local network.
+
+Entities, unique IDs, names, settings and polling intervals do not change.
+
 ## 0.1.3
 
 ### Changed
